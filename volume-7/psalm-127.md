@@ -170,5 +170,5 @@ They shall not be ashamed, but they shall speak with the *enemies in the gate.* 
 
 **Verses 4-5 &mdash;** 1\. The dependence of children upon parents. a) For safety. They are in their quiver. b) For direction. They are sent forth by them. c) For support. They are in the hands of the mighty. 2\. The dependence of parents upon children. a) For defence. Who will hear a parent spoken against? b) For happiness. "A wise son maketh", etc. Children elicit some of the noblest and most tender emotions of human nature. Happy is the Christian minister who with a full quiver can say, "Here am I, and the children which thou hast given me." &mdash; *G. R.* 
 
-**Verse 6 &mdash;** "The Reward of Well doing Sure." &mdash; *Sermon by Henry Melvill, in "The Pulpit" 1856*
+**Verse 5 &mdash;** "The Reward of Well doing Sure." &mdash; *Sermon by Henry Melvill, in "The Pulpit" 1856*
 
