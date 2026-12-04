@@ -351,7 +351,7 @@ For he hath looked down from the heights of his *sanctuary,* or "leaned from the
 
 **Verse 10 &mdash;** 1\. The trial of trials— *thine* indignation and *thy* wrath. 2\. The aggravation of that trial—former favour, "thou hast lifted me up, "etc. 3\. The best behaviour under it: see Ps 102:9, 12-13.
 
-**Verse l0** (*last cause*). The prosperity of a church or an individual often followed by declension; worldly aggrandisement frequently succeeded by affliction; great joy in the Lord very generally succeeded by trial.
+**Verse 10** (*last clause*). The prosperity of a church or an individual often followed by declension; worldly aggrandisement frequently succeeded by affliction; great joy in the Lord very generally succeeded by trial.
 
 **Verses 11-12 &mdash;** *I* and *Thou*, or the notable contrast. 1\. *I:* my days are like a shadow, (a) Because it is unsubstantial; because it partakes of the nature of the darkness which is to absorb it; because the longer it becomes the briefer its continuance. (b) I am like grass cut down by the scythe; scorched by drought. 2\. *Thou.* Lord. Ever enduring. Ever memorable. Ever the study of passing generations of men. &mdash; *C. D.* 
 
