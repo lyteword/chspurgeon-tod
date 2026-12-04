@@ -171,6 +171,12 @@ With my mouth will I make known thy faithfulness to all *generations.* The utter
 
 *I will set his hand also in the sea, and his right hand in the rivers.* He shall reach far beyond the little rivers which stand for boundaries in Palestine; he shall by his power embrace all lands from sea to sea. He shall have his hand in the ocean and his right hand in earth's mightiest streams. As monarchs hold in their hands a globe to set forth their dominion over the earth, he shall grasp the far more unconquerable sea, and be Lord of all. This power is to be given him of the Lord, and is to be abiding; so we understand the words *"I will set."* The verse has in it a voice of good cheer concerning sailors, and all dwellers on the waters; the hand of Jesus is over them, and as he found his first apostles by the sea, so we trust he still finds earnest disciples there.
 
+### Verse 26
+
+> He shall cry unto me, Thou *art* my father, my God, and the rock of my salvation.
+
+*He shall cry unto me, thou art my father.* David's seed would be a praying race, and so in the main they were, and when they were not they smarted for it. The Lord Jesus was pre-eminent in prayer, and his favourite mode of address was "Father." Never was there a son more filial in his cries than "the Firstborn among many brethren." God had one son without sin, but he never had a Son who lived without prayer. *My God,* so our Lord called his father when upon the cross. *And the rock of my salvation.* It was to his Father that he turned for help when in sore anguish in Gethsemane, and to him he committed his spirit in the article of death. In this filial crying the true sons should imitate him. This is the common language of the elect family: adoption, reverence, trust, must all speak in their turns, and will do if we are heirs according to promise. To say to God "Thou art my father" is more than learning and talent can teach us; the new birth is essential to this. Reader, hast thou the nature of a child and the spirit of one who can cry, "Abba, Father"?
+
 ### Verse 27
 
 > Also I will make him *my* firstborn, higher than the kings of the earth.

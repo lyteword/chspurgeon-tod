@@ -61,7 +61,7 @@ is but a proper wish, and contains within it no trace of personal ill will. We d
 
 *Wherewith the mower filleth not his hand; nor he that bindeth sheaves his bosom.* When with his sickle the husbandman would cut down the tufts, he found nothing to lay hold upon: the grass promised fairly enough, but there was no fulfilment, there was nothing to cut or to carry, nothing for the hand to grasp, nothing for the lap to gather. Easterners carry their corn in their bosoms, but in this case there was nothing to bear home. Thus do the wicked come to nothing. By God's just appointment they prove a disappointment. Their fire ends in smoke; their verdure turns to vanity; their flourishing is but a form of withering. No one profits by them, least of all are they profitable to themselves. Their aim is bad, their work is worse, their end is worst of all.
 
-## Verse 8
+### Verse 8
 
 > Neither do they which go by say, The blessing of the Lord *be* upon you: we bless you in the name of the Lord.
 
@@ -149,4 +149,4 @@ is but a proper wish, and contains within it no trace of personal ill will. We d
 
 **Verses 5-8 &mdash;** 1\. The characters described. a) They do not love Zion. They say not, "Lord, I have loved the habitation of thine house", etc. b) They hate Zion—both its King and its subjects. 2\. Their prosperity: "As the grass", etc. 3\. Their end. a) Shame: "Let them be confounded." b) Loss: "Turned back." c) Disappointment. No mowing; no reaping. d) Dishonour. Unblessed by others as well as in themselves. &mdash; *G. R.* 
 
-**Verses 6-9 &mdash;** The wicked flourishing and perishing. 1\. Eminent in position. 2\. Envied in prosperity. 3\. Evanescent in duration. 4\. Empty as to solidity. 5\. Excepted from blessing.
+**Verses 6-8 &mdash;** The wicked flourishing and perishing. 1\. Eminent in position. 2\. Envied in prosperity. 3\. Evanescent in duration. 4\. Empty as to solidity. 5\. Excepted from blessing.

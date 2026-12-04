@@ -139,7 +139,15 @@ Many have thought to worship Jehovah, and other gods with him; but this holy man
 
 > Bless the Lord, O house of Levi: ye that fear the Lord, bless the Lord.
 
-*Bless the Lord, O house of Levi.* These helped the priests in other things, let them aid them in this also. The house of Israel comprehends all the chosen seed; then we come down to the smaller but more central ring of the house of Aaron, and now we widen out to the whole tribe of Levi. Let reverence and adoration spread from man to man until the whole lump of humanity shall be leavened. The house of Levi had choice reasons for blessing God: read the Levite story and see. Remember that the whole of the Levites were set apart for holy service, and supported by tim tribes allotted to them; therefore they were in honour bound above all others to worship Jehovah with cheerfulness.
+*Bless the Lord, O house of Levi.* These helped the priests in other things, let them aid them in this also. The house of Israel comprehends all the chosen seed; then we come down to the smaller but more central ring of the house of Aaron, and now we widen out to the whole tribe of Levi. Let reverence and adoration spread from man to man until the whole lump of humanity shall be leavened. The house of Levi had choice reasons for blessing God: read the Levite story and see. Remember that the whole of the Levites were set apart for holy service, and supported by the tribes allotted to them; therefore they were in honour bound above all others to worship Jehovah with cheerfulness.
+
+*Ye that fear the Lord, bless the Lord.* These are the choicer spirits, the truly spiritual: they are not the Lord's in name only, but in heart and spirit. The Father seeketh such to worship him. If Aaron and Levi both forget and fail, these will not. It may be that this verse is intended to bring in God-fearing men who were not included under Israel, Aaron, and Levi. They were Gentile proselytes, and this verse opens the door and bids them enter. Those who fear God need not wait for any other qualification for sacred service: godly fear proves us to be in the covenant with Israel, in the priesthood with Aaron, and in the service of the Lord with Levi. Filial fear, such as saints feel towards the Lord, does not hinder their praise; nay, it is the main source and fountain of their adoration.
+
+### Verse 21
+
+> Blessed be the Lord out of Zion, which dwelleth at Jerusalem. Praise ye the Lord.
+
+*Blessed be the Lord out of Zion, which dwelleth at Jerusalem.* Let him be most praised at home. Where he blesses most, let him be blessed most. Let the beloved mount of Zion and the chosen city of Jerusalem echo his praises. He remains among his people: he is their dwelling-place, and they are his dwelling-place: let this intimate communion ensure intense gratitude on the part of his chosen. The temple of holy solemnities which is Christ, and the city of the Great King, which is the church, may fitly be regarded as the head-quarters of the praises of Jehovah, the God of Israel. *Praise ye the Lord.* Hallelujah. Amen, and Amen.
 
 ## Explanatory Notes & Quaint Sayings
 

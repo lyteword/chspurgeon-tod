@@ -14,6 +14,12 @@ description: >
 
 ## Exposition
 
+### Verse 1
+
+> In thee, O Lord, do I put my trust: let me never be put to confusion.
+
+*In thee, O Lord, do I put my trust.* Jehovah deserves our confidence; let him have it all. Every day must we guard against every form of reliance upon an arm of flesh, and hourly hang our faith upon the ever faithful God. Not only *on* God must we rest, as a man stands on a rock, but in him must we trust, as a man hides in a cave. The more intimate we are with the Lord, the firmer will our trust be. God knows our faith, and yet he loves to hear us avow it; hence, the psalmist not only trusts in the Lord, but tells him that he is so trusting. *Let me never be put to confusion.* So long as the world stands, stand thou by me; yea, for ever and ever be faithful to thy servant. If thou forsake me, men will ridicule my religion, and how shall I be able to answer them? Confusion will silence me, and thy cause will be put to shame. This verse is a good beginning for prayer; those who commence with trust shall conclude with joy.
+
 ### Verse 2
 
 > Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.

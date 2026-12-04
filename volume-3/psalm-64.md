@@ -56,6 +56,12 @@ description: >
 
 *But God shall shoot at them with an arrow.* They shot, and shall be shot. A greater archer than they are shall take sure aim at their hearts. One of his arrows shall be enough, for he never misses his aim. The Lord turns the tables on his adversaries, and defeats them at their own weapons. Suddenly shall they be wounded. They were looking to surprise the saint, but, lo! they are taken at unawares themselves; they desired to inflict deadly wounds, and are smitten themselves with wounds which none can heal. While they were bending their bows, the great Lord had prepared his bow already, and he let slip the shaft when least they looked for such an unsparing messenger of justice. "Vengeance is mine; I will repay, saith the Lord." The righteous need not learn the arts of self defence or of attack, their avenging is in better hands than their own.
 
+### Verse 8
+
+> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
+
+*So they shall make their own tongue to fall upon themselves.* Their slander shall recoil. Their curses shall come home to roost. Their tongue shall cut their throats. It was both sword, and bow and arrow; it shall be turned against them, and bring home to them full punishment. *All that see them shall flee away.* Afraid, both of them and their overthrow, their former friends shall give them wide space, lest they perish with them. Wo cares to go near to Herod when the worms are eating him? or to be in the same chariot with Pharaoh when the waves roar round him? Those who crowded around a powerful persecutor, and cringed at his feet, are among the first to desert him in the day of wrath. Woe unto you, ye liars! Who will desire fellowship with you in your seething lake of fire?
+
 ### Verse 9
 
 > And all men shall fear, and shall declare the work of God; for they shall wisely consider of his doing.

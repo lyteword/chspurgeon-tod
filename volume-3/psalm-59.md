@@ -105,9 +105,9 @@ For God is my defence, my high place, my fortress, the place of my resort in the
 
 Here verse six is repeated, as if the songster defied his foes and revelled in the thought of their futile search, their malice, their disappointment, their rage, their defeated vigilance, their wasted energy. He laughs to think that all the city would know how they were deceived, and all Israel would ring with the story of the image and the goats' hair in the bed. Nothing was more a subject of Oriental merriment than a case in which the crafty are deceived, and nothing more makes a man the object of derision than to be outwitted by a woman, as in this instance Saul and his base minions were by Michal. The warrior poet hears in fancy the howl of rage in the council of his foes when they found their victim clean escaped from their hands.
 
-### Verse 16
+### Verse 15
 
-> But I will sing of thy power; yea, I will sing aloud of thy mercy in the morning: for thou hast been my defence and refuge in the day of my trouble.
+> Let them wander up and down for meat, and grudge if they be not satisfied.
 
 *Let them wander up and down for meat.* Like dogs that have missed the expected carcass, let them go up and down dissatisfied, snapping at one another, and too disappointed to be quiet and take the matter easily. And grudge if they be not satisfied. Let them act like those who cannot believe that they have lost their prey: like a herd of Oriental dogs, unhoused, unkennelled, let them prowl about seeking a prey which they shall never find. Thus the menial followers of Saul paraded the city in vain hope of satisfying their malice and their master. "Surely, "say they, "we shall have him yet. We cannot endure to miss him. Perhaps he is in yonder corner, or concealed is such a hiding place. We must have him. We grudge him his life. Our lust for his blood is hot, nor can we be persuaded but that we shall light upon him." See the restlessness of wicked men; this will increase as their enmity to God increases, and in hell it will be their infinite torment. What is the state of the lost, but the condition of an ambitious camp of rebels, who have espoused a hopeless cause, and will not give it up, but are impelled by their raging passions to rave on against the cause of God, of truth, and of his people.
 

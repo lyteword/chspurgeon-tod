@@ -266,7 +266,7 @@ This mercy to the aged proves the faithfulness of their God, and leads them to s
 
 **Verse 12 &mdash;** 1\. The righteous flourish in all places. Palm in the valley, cedar on the mountain. 2\. In all seasons. Both trees are evergreen. 3\. Under all circumstances. Palm in drought, cedar in storm and frost. &mdash; *G. R.* 
 
-**Verses 14-16 &mdash;** 1\. Regeneration—"planted." 2\. Growth in grace—"flourish." 3\. Usefulness—"fruit." 4\. Perseverance—"old age." 5\. The reason of it all—"to shew that the Lord", etc.
+**Verses 13-15 &mdash;** 1\. Regeneration—"planted." 2\. Growth in grace—"flourish." 3\. Usefulness—"fruit." 4\. Perseverance—"old age." 5\. The reason of it all—"to shew that the Lord", etc.
 
-**Verse 15-16 &mdash;** The reason and the pledge of final perseverance. &mdash; *C. A. Davis* 
+**Verses 14-15 &mdash;** The reason and the pledge of final perseverance. &mdash; *C. A. Davis* 
 
