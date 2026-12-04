@@ -222,7 +222,7 @@ Even of the children of Israel. The Lord knoweth them that are his. He knows the
 
 **Verse 10 &mdash;** The wildest, the quietest, the most depressed, and the most aspiring should each have its song.
 
-**Verses 11-18 &mdash;** 1\. The universal King. Alone in excelling. Supreme in glory. 2\. The universal summons. Of all nations, ranks, classes and ages. Foreshadowing the Judgment. 3\. The universal duty: praise, —constant, emphatic, growing. &mdash; *W. B. H.* 
+**Verses 11-13 &mdash;** 1\. The universal King. Alone in excelling. Supreme in glory. 2\. The universal summons. Of all nations, ranks, classes and ages. Foreshadowing the Judgment. 3\. The universal duty: praise, —constant, emphatic, growing. &mdash; *W. B. H.* 
 
 **Verse 12 &mdash;** God to be served by strength and beauty, experience and expectation.
 
