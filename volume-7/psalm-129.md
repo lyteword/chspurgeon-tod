@@ -149,4 +149,4 @@ is but a proper wish, and contains within it no trace of personal ill will. We d
 
 **Verses 5-8 &mdash;** 1\. The characters described. a) They do not love Zion. They say not, "Lord, I have loved the habitation of thine house", etc. b) They hate Zion—both its King and its subjects. 2\. Their prosperity: "As the grass", etc. 3\. Their end. a) Shame: "Let them be confounded." b) Loss: "Turned back." c) Disappointment. No mowing; no reaping. d) Dishonour. Unblessed by others as well as in themselves. &mdash; *G. R.* 
 
-**Verses 6-9 &mdash;** The wicked flourishing and perishing. 1\. Eminent in position. 2\. Envied in prosperity. 3\. Evanescent in duration. 4\. Empty as to solidity. 5\. Excepted from blessing.
+**Verses 6-8 &mdash;** The wicked flourishing and perishing. 1\. Eminent in position. 2\. Envied in prosperity. 3\. Evanescent in duration. 4\. Empty as to solidity. 5\. Excepted from blessing.
