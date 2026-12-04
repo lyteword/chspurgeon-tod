@@ -104,6 +104,54 @@ Having spread the sad case before the Lord, the pleader now urges another series
 
 *For God is my King of old.* How consoling is this avowal! Israel in holy loyalty acknowledges her King, and claims to have been his possession from of old, and thence she derives a plea for defence and deliverance. If the Lord be indeed the sole monarch of our bosoms, he will in his love put forth his strength on our behalf; if from eternity he has claimed us as his own, he will preserve us from the insulting foe. Working salvation in the midst of the earth. From the most remote period of Israel's history the Lord had worked out for her many salvations; especially at the Red Sea, the very heart of the world was astonished by his wonders of deliverance. Now, every believer may plead at this day the ancient deeds of the Lord, the work of Calvary, the overthrow of sin, death, and hell. He who wrought out our salvation of old will not, cannot desert us now. Each past miracle of grace assures us that he who has begun to deliver will continue to redeem us from all evil. His deeds of old were public and wrought in the teeth of his foes, they were no delusions or make believes; and, therefore, in all our perils we look for true and manifest assistance, and we shall surely receive it.
 
+### Verse 13
+
+> Thou didst divide the sea by thy strength: thou brakest the heads of the dragons in the waters.
+
+*Thou didst divide the sea by thy strength.* Infinite power split the Red Sea in twain. Israel delighted to rehearse this famous act of the Lord. *Thou brakest the heads of the dragons in the waters.* Monsters long accustomed to the deep found themselves left high and dry. Huge things of the sea-cave and the coral grot were deprived of their vital element, and left with crushed heads upon the dry channel bed. There, too, that old dragon Pharaoh was utterly broken, and Egypt herself had the head of her power and pomp broken with an almighty blow. Even thus is that old dragon broken by him who came to bruise the serpent's head, and the sea of wrath no longer rolls before us; we pass through it dry-shod. Our faith as to the present is revived by glad memories of the past.
+
+### Verse 14
+
+> Thou brakest the heads of leviathan in pieces, *and* gavest him *to be* meat to the people inhabiting the wilderness.
+
+*Thou brakest the heads of leviathan in pieces.* It is the Lord who has done it all. The mighty dragon of Egypt was utterly slain, and his proud heads broken in pieces. Our Lord Jesus is the true Hercules, dragons with a hundred heads are crushed beneath his foot: the infernal hydra he utterly vanquishes. *And gavest him to be meat to the people inhabiting the wilderness.* Not only did the wild beasts feed upon the carcasses of the Egyptians, but the dwellers along the shores stripped the bodies and enriched themselves with the spoil. Israel, too, grew rich with the relics of her drowned adversaries. How often do great afflictions work our lasting good. Leviathan, who would have devoured us, is himself devoured, and out of the monster we gather sweetness. Let us not give way to fear; hydra-headed evils shall be slain, and monstrous difficulties shall be overcome, and all things shall work our lasting good.
+
+### Verse 15
+
+> Thou didst cleave the fountain and the flood: thou driedst up mighty rivers.
+
+*Thou didst cleave the fountain and the flood.* Jordan was divided by Jehovah's power; the Lord is able to repeat his miracles, what he did with a sea, he can do with a river; lesser difficulties shall be removed as well as greater ones. Perhaps the fountain refers to the smitten rock, which from its cleft poured forth a perpetual stream; so the Lord opens to us springs of water in the wilderness. *Thou driedst up mighty rivers,* rivers which were permanent, and not like the transient torrents of the land, were dried up for awhile; the Jordan itself, being such, was laid dry for a season. Observe the repetition of the pronoun "thou;" the song is all for God, and the prayer is all directed to him. The argument is that he who wrought such wonders would be pleased to do the like now that an emergency had arisen.
+
+### Verse 16
+
+> The day *is* thine, the night also *is* thine: thou hast prepared the light and the sun.
+
+*The day is thine, the night also is thine.* Thou art not restricted by times and seasons. Our prosperity comes from thee, and our adversity is ordained by thee. Thou rulest in the darkness, and one glance of thine eye kindles it into day. Lord, be not slack to keep thy word, but rise for the help of thy people. *Thou hast prepared the light and the sun.* Both light and the light-bearer are of thee. Our help, and the instrument of it, are both in thy hand. There is no limit to thy power; be pleased to display it and make thy people glad. Let thy sacred preparations of mercy ripen; say, "Let there be light," and light shall at once dispel our gloom.
+
+### Verse 17
+
+> Thou hast set all the borders of the earth: thou hast made summer and winter.
+
+*Thou hast set all the borders of the earth.* Land and sea receive their boundaries from thee. Continents and islands are mapped by thy hand. Observe, again, how everything is ascribed to the divine agency by the use of the pronoun "thou;" not a word about natural laws, and original forces, but the Lord is seen as working all. It will be well when all our "ologies" are tinctured with "theology," and the Creator is seen at work amid his universe. The argument of our text is, that he who bounds the sea can restrain his foes; and he who guards the borders of the dry land can also protect his chosen. *Thou hast made summer and winter.* Return, then, good Lord, to us the bright summer days of joy. We know that all our changes come of thee, we have already felt the rigours of thy winter, grant us now the genial glow of thy summer smile. The God of nature is the God of grace; and we may argue from the revolving seasons that sorrow is not meant to rule the year, the flowers of hope will blossom, and ruddy fruits of joy will ripen yet.
+
+### Verse 18
+
+> Remember this, *that* the enemy hath reproached, O Lord, and *that* the foolish people have blasphemed thy name.
+
+*Remember this, that the enemy hath reproached, O Lord.* Against thee, the ever glorious Maker of all things, have they spoken, thine honour have they assailed, and defied even thee. This is forcible pleading indeed, and reminds us of Moses and Hezekiah in their intercessions: "What wilt thou do unto thy great name?" "It may be that the Lord thy God will hear the words of Rabshakeh, who hath reproached the living God." Jehovah is a jealous God, and will surely glorify his own name; here our hope finds foothold. *And that the foolish people have blasphemed thy name.* The meanness of the enemy is here pleaded. Sinners are fools, and shall fools be allowed to insult the Lord and oppress his people; shall the abjects curse the Lord and defy him to his face? When error grows too bold its day is near, and its fall certain. Arrogance foreshadows ripeness of evil, and the next step is rottenness. Instead of being alarmed when bad men grow worse and more audacious, we may reasonably take heart, for the hour of their judgment is evidently near.
+
+### Verse 19
+
+> O deliver not the soul of thy turtledove unto the multitude *of the wicked*: forget not the congregation of thy poor for ever.
+
+*O deliver not the soul of thy turtledove unto the multitude of the wicked.* Thy poor church is weak and defenceless as a dove, but yet her adversaries cannot touch her without thy permission; do not give them leave to devour her, consign her not to the merciless fangs of her foes. She is thy dove, thy turtle, thy favoured one, do not cast her to her enemies. Be merciful, and preserve the weak. Thus may we each plead, and with good hope of prevailing, for the Lord is very pitiful and full of compassion. *Forget not the congregation of thy poor for ever.* They look to thee for everything, for they are very poor, and they are thy poor, and there is a company of them, collected by thyself; do not turn thy back on them for long, do not appear strange unto them, but let their poverty plead with thee; turn thou unto them, and visit thine afflicted. In such pleas we also can personally join when at any time we are sorely tried, and the Lord's presence is hidden from us.
+
+### Verse 20
+
+> Have respect unto the covenant: for the dark places of the earth are full of the habitations of cruelty.
+
+*Have respect unto the covenant.* Here is the master-key—heaven's gate must open to this. God is not a man that he should lie; his covenant he will not break, nor alter the thing that hath gone forth out of his lips. The Lord had promised to bless the seed of Abraham, and make them a blessing; here they plead that ancient word, even as we also may plead the covenant made with the Lord Jesus for all believers. What a grand word it is! Reader, do you know how to cry "Have respect unto thy covenant"? *For the dark places of the earth are full of the habitations of cruelty.* Darkness is the fit hour for beasts of prey, and ignorance the natural dwelling-place of cruelty. All the world is in a measure dark, and hence everywhere there are cruel enemies of the Lord's people; but in some places a sevenfold night of superstition and unbelief has settled down, and there rage against the saints reaches to madness. Has not the Lord declared that the whole earth shall be filled with his glory? How can this be if he always permits cruelty to riot in dark places? Surely, he must arise, and end the days of wrong, the era of oppression. This verse is a most telling missionary prayer.
+
 ### Verse 21
 
 > O let not the oppressed return ashamed: let the poor and needy praise thy name.
