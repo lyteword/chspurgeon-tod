@@ -1,9 +1,9 @@
 ---
-title: "Psalm 110 | The Treasury of David"
-linkTitle: 'Psalm 110'
+title: "Psalm 110"
+linkTitle: "Psalm 110"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The subject is The Priest King."
+group: "Psalms"
 weight: 110
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The subject is The Priest King.
 ---
 
 # Psalm 110

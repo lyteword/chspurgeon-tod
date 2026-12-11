@@ -1,9 +1,9 @@
 ---
-title: "Psalm 106 | The Treasury of David"
-linkTitle: 'Psalm 106'
+title: "Psalm 106"
+linkTitle: "Psalm 106"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Israel's history is here written with the view of showing human sin, even as the preceding psalm was composed to magnify divine goodness."
+group: "Psalms"
 weight: 106
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Israel's history is here written with the view of showing human sin, even as the preceding psalm was composed to magnify divine goodness.
 ---
 
 # Psalm 106

@@ -1,9 +1,9 @@
 ---
-title: "Psalm 109 | The Treasury of David"
-linkTitle: 'Psalm 109'
+title: "Psalm 109"
+linkTitle: "Psalm 109"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. A Psalm of David."
+group: "Psalms"
 weight: 109
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. A Psalm of David.
 ---
 
 # Psalm 109
