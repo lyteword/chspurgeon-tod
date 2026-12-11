@@ -1,9 +1,9 @@
 ---
-title: "Psalm 57 | The Treasury of David"
-linkTitle: 'Psalm 57'
+title: "Psalm 57"
+linkTitle: "Psalm 57"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We have here prayer, Ps 57:1-6, and praise, Ps 57:7-11."
+group: "Psalms"
 weight: 57
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We have here prayer, Ps 57:1-6, and praise, Ps 57:7-11.
 ---
 
 # Psalm 57

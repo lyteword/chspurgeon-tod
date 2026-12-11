@@ -1,9 +1,9 @@
 ---
-title: "Psalm 70 | The Treasury of David"
-linkTitle: 'Psalm 70'
+title: "Psalm 70"
+linkTitle: "Psalm 70"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. ## Exposition'"
+group: "Psalms"
 weight: 70
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. ## Exposition'
 ---
 
 # Psalm 70

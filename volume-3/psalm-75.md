@@ -1,9 +1,9 @@
 ---
-title: "Psalm 75 | The Treasury of David"
-linkTitle: 'Psalm 75'
+title: "Psalm 75"
+linkTitle: "Psalm 75"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The people's song of gratitude and adoration begins the hymn in Ps 75:1."
+group: "Psalms"
 weight: 75
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The people's song of gratitude and adoration begins the hymn in Ps 75:1.
 ---
 
 # Psalm 75

@@ -1,9 +1,9 @@
 ---
-title: "Psalm 53 | The Treasury of David"
-linkTitle: 'Psalm 53'
+title: "Psalm 53"
+linkTitle: "Psalm 53"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The evil nature of man is here brought before our view a second time, in almost the same inspired words."
+group: "Psalms"
 weight: 53
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The evil nature of man is here brought before our view a second time, in almost the same inspired words.
 ---
 
 # Psalm 53

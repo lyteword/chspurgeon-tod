@@ -1,9 +1,9 @@
 ---
-title: "Psalm 69 | The Treasury of David"
-linkTitle: 'Psalm 69'
+title: "Psalm 69"
+linkTitle: "Psalm 69"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm consists of two portions of 18 verses each."
+group: "Psalms"
 weight: 69
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm consists of two portions of 18 verses each.
 ---
 
 # Psalm 69
