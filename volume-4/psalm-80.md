@@ -1,9 +1,9 @@
 ---
-title: "Psalm 80 | The Treasury of David"
-linkTitle: 'Psalm 80'
+title: "Psalm 80"
+linkTitle: "Psalm 80"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm divides itself naturally at the refrain which occurs three times: \"Turn us again, O God,\" etc."
+group: "Psalms"
 weight: 80
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm divides itself naturally at the refrain which occurs three times: "Turn us again, O God," etc.
 ---
 
 # Psalm 80

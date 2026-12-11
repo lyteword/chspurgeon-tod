@@ -1,9 +1,8 @@
 ---
-title: "Psalm 119 Verses 49-56 | The Treasury of David"
-linkTitle: 'Verses 49-56'
+title: "Psalm 119 Verses 49-56"
+linkTitle: "Verses 49-56"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Remember the word unto thy servant, upon which thou hast caused me to hope."
 weight: 7
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Remember the word unto thy servant, upon which thou hast caused me to hope.
 ---
 
 # Verses 49-56

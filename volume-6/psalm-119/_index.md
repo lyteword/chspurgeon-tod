@@ -1,12 +1,10 @@
 ---
-title: "Psalm 119 | The Treasury of David"
-linkTitle: 'Psalm 119'
+title: "Psalm 119"
+linkTitle: "Psalm 119"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. It is The Longest Psalm, and this is a sufficiently distinctive name for it."
+group: "Psalms"
 weight: 119
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. It is The Longest Psalm, and this is a sufficiently distinctive name for it. 
 ---
-
-# Psalm 119
 
 **Title &mdash;** *There is no title to this Psalm, neither is any author's name mentioned. It is The Longest Psalm, and this is a sufficiently distinctive name for it. It equals in bulk twenty-two psalms of the average length of the Songs of Degrees. Nor is it long only; for it equally excels in breadth of thought, depth of meaning, and height of fervour. It is like the celestial city which lieth four square, and the height and the breadth of it are equal. Many superficial readers have imagined that it harps upon one string, and abounds in pious repetitions and redundancies; but this arises from the shallowness of the reader's own mind: those who have studied this divine hymn, and carefully noted each line of it, are amazed at the variety and profundity of the thought. Using only a few words, the writer has produced permutations and combinations of meaning which display his holy familiarity with his subject, and the sanctified ingenuity of his mind. He never repeats himself; for if the same sentiment recurs it is placed in a fresh connection, and so exhibits another interesting shade of meaning. The more one studies it the fresher it becomes. As those who drink the Nile water like it better every time they take a draught, so does this Psalm become the more full and fascinating the oftener you turn to it. It contains no idle word; the grapes of this cluster are almost to bursting full with the new wine of the kingdom. The more you look into this mirror of a gracious heart the more you will see in it. Placid on the surface as the sea of glass before the eternal throne, it yet contains within its depths an ocean of fire, and those who devoutly gaze into it shall not only see the brightness, but feel the glow of the sacred flame. It is loaded with holy sense, and is as weighty as it is bulky. Again and again have we cried while studying it, "Oh the depths!" Yet these depths are hidden beneath an apparent simplicity, as Augustine has well and wisely said, and this makes the exposition all the more difficult. Its obscurity is hidden beneath a veil of light, and hence only those discover it who are in thorough earnest, not only to look on the word, but, like the angels, to look into it.*
 
@@ -148,30 +146,6 @@ As to the remaining word "way," that occurs but twice as a characteristic word, 
 
 ## Exposition
 
-{{< cards >}}
- {{< card link="./verses-1-8" title="Verses 1 to 8" icon="book-open" >}}
- {{< card link="./verses-9-16" title="Verses 9 to 16" icon="book-open" >}}
- {{< card link="./verses-17-24" title="Verses 17 to 24" icon="book-open" >}}
- {{< card link="./verses-25-32" title="Verses 25 to 32" icon="book-open" >}}
- {{< card link="./verses-33-40" title="Verses 33 to 40" icon="book-open" >}}
- {{< card link="./verses-41-48" title="Verses 41 to 48" icon="book-open" >}}
- {{< card link="./verses-49-56" title="Verses 49 to 56" icon="book-open" >}}
- {{< card link="./verses-57-64" title="Verses 57 to 64" icon="book-open" >}}
- {{< card link="./verses-65-72" title="Verses 65 to 72" icon="book-open" >}}
- {{< card link="./verses-73-80" title="Verses 73 to 80" icon="book-open" >}}
- {{< card link="./verses-81-88" title="Verses 81 to 88" icon="book-open" >}}
- {{< card link="./verses-89-96" title="Verses 89 to 96" icon="book-open" >}}
- {{< card link="./verses-97-104" title="Verses 97 to 104" icon="book-open" >}}
- {{< card link="./verses-105-112" title="Verses 105 to 112" icon="book-open" >}}
- {{< card link="./verses-113-120" title="Verses 113 to 120" icon="book-open" >}}
- {{< card link="./verses-121-128" title="Verses 121 to 128" icon="book-open" >}}
- {{< card link="./verses-129-136" title="Verses 129 to 136" icon="book-open" >}}
- {{< card link="./verses-137-144" title="Verses 137 to 144" icon="book-open" >}}
- {{< card link="./verses-145-152" title="Verses 145 to 152" icon="book-open" >}}
- {{< card link="./verses-153-160" title="Verses 153 to 160" icon="book-open" >}}
- {{< card link="./verses-161-168" title="Verses 161 to 168" icon="book-open" >}}
-{{< /cards >}}
-
 ## Works Upon The One-Hundred-Nineteenth Psalm
 
 Two and Twentie Sermons of Maister Iohn Caluin. In which Sermons is most religiously handled, the hundredth and nineteenth Psalme of Dauid, by eight verses apart according to the Hebrew Alphabet. Translated out of French into Englishe by
@@ -200,5 +174,3 @@ Exposition of Psalms 119:0 as illustrative of the Character and Exercises of Chr
 Lord's Day Literature: or, Illustrations of the Book of Psalms, from the Hundred and Nineteenth Psalm consecutively. By R. B. SANDERSON, Esq., B.A. 12mo 1842.
 
 The Utterance of the 119. Psalm; expounded in a Series of Lectures. By the Rev. JOHN STEPHEN, A.M. Free John Knox's, Aberdeen... 1861. 2mo
-
-

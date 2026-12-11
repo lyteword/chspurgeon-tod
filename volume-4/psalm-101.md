@@ -1,9 +1,9 @@
 ---
-title: "Psalm 101 | The Treasury of David"
-linkTitle: 'Psalm 101'
+title: "Psalm 101"
+linkTitle: "Psalm 101"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This is just such a psalm as the man after God's own heart would compose when he was about to become king in Israel."
+group: "Psalms"
 weight: 101
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This is just such a psalm as the man after God's own heart would compose when he was about to become king in Israel. 
 ---
 
 # Psalm 101

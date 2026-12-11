@@ -1,9 +1,9 @@
 ---
-title: "Psalm 23 | The Treasury of David"
-linkTitle: 'Psalm 23'
+title: "Psalm 23"
+linkTitle: "Psalm 23"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. There is no inspired title to this psalm, and none is needed, for it records no special event, and needs no other key than that which every Christian may find in his own bosom."
+group: "Psalms"
 weight: 23
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. There is no inspired title to this psalm, and none is needed, for it records no special event, and needs no other key than that which every Christian may find in his own bosom.
 ---
 
 # Psalm 23

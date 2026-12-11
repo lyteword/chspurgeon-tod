@@ -1,9 +1,9 @@
 ---
-title: "Psalm 133 | The Treasury of David"
-linkTitle: 'Psalm 133'
+title: "Psalm 133"
+linkTitle: "Psalm 133"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We see no reason for depriving David of the authorship of this sparkling sonnet."
+group: "Psalms"
 weight: 133
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We see no reason for depriving David of the authorship of this sparkling sonnet. 
 ---
 
 # Psalm 133

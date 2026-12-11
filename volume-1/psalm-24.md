@@ -1,9 +1,9 @@
 ---
-title: "Psalm 24 | The Treasury of David"
-linkTitle: 'Psalm 24'
+title: "Psalm 24"
+linkTitle: "Psalm 24"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm makes a pair with the fifteenth Psalm..."
+group: "Psalms"
 weight: 24
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm makes a pair with the fifteenth Psalm...
 ---
 
 

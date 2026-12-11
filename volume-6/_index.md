@@ -1,27 +1,9 @@
 ---
-title: Volume Six - The Treasury of David | Read Bible Commentaries Online
+title: "Volume Six — Psalms 119 to 124"
 linkTitle: "Volume Six"
-description: >
-  Explore commentary on Psalms 119 and Psalm 120 through 124 in Volume Six of the Treasury of David by Charles Spurgeon.
-layout: single-section
+description: "Charles Spurgeon's exposition of Psalm 119 and Psalms 120 through 124 in Volume Six of The Treasury of David."
+meta: "Old Testament · Psalms 119–124"
+weight: 6
 ---
 
-# Volume Four - Commentary on Psalms 79 to 103
-
-## Table of Contents
-
-{{< cards >}}
-  {{< card link="./preface" title="Preface" icon="book-open" >}}
-{{< /cards >}}
-
-### Psalms of Volume Six
-
-{{< cards >}}
-  {{< card link="./psalm-119" title="Psalm 119" icon="book-open" >}}
-  {{< card link="./psalm-120" title="Psalm 120" icon="book-open" >}}
-  {{< card link="./psalm-121" title="Psalm 121" icon="book-open" >}}
-  {{< card link="./psalm-122" title="Psalm 122" icon="book-open" >}}
-  {{< card link="./psalm-123" title="Psalm 123" icon="book-open" >}}
-  {{< card link="./psalm-124" title="Psalm 124" icon="book-open" >}}
-{{< /cards >}}
-
+Volume Six is devoted largely to Psalm 119—the monumental alphabetical ode celebrating the beauty and sufficiency of God's Word—before turning to the opening Songs of Degrees in Psalms 120 through 124. Spurgeon expounds every stanza of the longest psalm alongside selected historical notes and homiletical sketches for teachers and preachers.

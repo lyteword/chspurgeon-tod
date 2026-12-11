@@ -1,9 +1,9 @@
 ---
-title: "Psalm 147 | The Treasury of David"
-linkTitle: 'Psalm 147'
+title: "Psalm 147"
+linkTitle: "Psalm 147"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The, song appears to divide itself into three portions."
+group: "Psalms"
 weight: 147
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The, song appears to divide itself into three portions.
 ---
 
 # Psalm 147

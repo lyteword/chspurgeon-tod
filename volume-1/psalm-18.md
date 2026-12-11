@@ -1,9 +1,9 @@
 ---
-title: "Psalm 18 | The Treasury of David"
-linkTitle: 'Psalm 18'
+title: "Psalm 18"
+linkTitle: "Psalm 18"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The first three verses are the proem or preface in which the resolve to bless God is declared."
+group: "Psalms"
 weight: 18
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The first three verses are the proem or preface in which the resolve to bless God is declared.
 ---
 
 

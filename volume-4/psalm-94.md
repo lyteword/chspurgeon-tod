@@ -1,9 +1,9 @@
 ---
-title: "Psalm 94 | The Treasury of David"
-linkTitle: 'Psalm 94'
+title: "Psalm 94"
+linkTitle: "Psalm 94"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In Ps 94:1-7 the psalmist utters his complaint against wicked oppressors."
+group: "Psalms"
 weight: 94
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In Ps 94:1-7 the psalmist utters his complaint against wicked oppressors.
 ---
 
 # Psalm 94

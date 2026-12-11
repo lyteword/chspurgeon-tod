@@ -1,9 +1,9 @@
 ---
-title: "Psalm 134 | The Treasury of David"
-linkTitle: 'Psalm 134'
+title: "Psalm 134"
+linkTitle: "Psalm 134"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm teaches us to pray for those who are continually ministering before the Lord, and it invites all ministers to pronounce benedictions upon their loving and prayerful people."
+group: "Psalms"
 weight: 134
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The Psalm teaches us to pray for those who are continually ministering before the Lord, and it invites all ministers to pronounce benedictions upon their loving and prayerful people.
 ---
 
 # Psalm 134

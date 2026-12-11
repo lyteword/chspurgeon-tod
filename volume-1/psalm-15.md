@@ -1,9 +1,9 @@
 ---
-title: "Psalm 15 | The Treasury of David"
-linkTitle: 'Psalm 15'
+title: "Psalm 15"
+linkTitle: "Psalm 15"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The first verse asks the question; the rest of the verses answer it."
+group: "Psalms"
 weight: 15
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The first verse asks the question; the rest of the verses answer it.
 ---
 
 # Psalm 15 

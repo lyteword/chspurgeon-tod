@@ -1,9 +1,9 @@
 ---
-title: "Psalm 30 | The Treasury of David"
-linkTitle: 'Psalm 30'
+title: "Psalm 30"
+linkTitle: "Psalm 30"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In Ps 30:1-3, David extols the Lord for delivering him..."
+group: "Psalms"
 weight: 30
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In Ps 30:1-3, David extols the Lord for delivering him...
 ---
 
 # Psalm 30

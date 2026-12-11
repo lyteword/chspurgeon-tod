@@ -1,9 +1,9 @@
 ---
-title: "Psalm 112 | The Treasury of David"
-linkTitle: 'Psalm 112'
+title: "Psalm 112"
+linkTitle: "Psalm 112"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The subject is stated in the first verse, and enlarged upon under several heads from 2 to 9."
+group: "Psalms"
 weight: 112
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The subject is stated in the first verse, and enlarged upon under several heads from 2 to 9. 
 ---
 
 # Psalm 112

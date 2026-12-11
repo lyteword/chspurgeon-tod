@@ -1,9 +1,9 @@
 ---
-title: "Psalm 88 | The Treasury of David"
-linkTitle: 'Psalm 88'
+title: "Psalm 88"
+linkTitle: "Psalm 88"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm is fragmentary, and the only division of any service to us would be that suggested by Albert Barnes, viz. A description of the sick man's sufferings (Ps 88:1-9), and a prayer for mercy and deliverance (Ps 88:10-18)."
+group: "Psalms"
 weight: 88
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm is fragmentary, and the only division of any service to us would be that suggested by Albert Barnes, viz. A description of the sick man's sufferings (Ps 88:1-9), and a prayer for mercy and deliverance (Ps 88:10-18). 
 ---
 
 # Psalm 88

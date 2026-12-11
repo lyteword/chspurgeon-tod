@@ -1,9 +1,9 @@
 ---
-title: "Psalm 142 | The Treasury of David"
-linkTitle: 'Psalm 142'
+title: "Psalm 142"
+linkTitle: "Psalm 142"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. A Prayer when he was in the cave."
+group: "Psalms"
 weight: 142
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. A Prayer when he was in the cave.
 ---
 
 # Psalm 142

@@ -1,9 +1,9 @@
 ---
-title: "Psalm 128 | The Treasury of David"
-linkTitle: 'Psalm 128'
+title: "Psalm 128"
+linkTitle: "Psalm 128"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. It is a family hymn, a song for a marriage, or a birth, or for any day in which a happy household has met to praise the Lord."
+group: "Psalms"
 weight: 128
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. It is a family hymn, a song for a marriage, or a birth, or for any day in which a happy household has met to praise the Lord.
 ---
 
 # Psalm 128

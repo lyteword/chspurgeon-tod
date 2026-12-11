@@ -1,9 +1,9 @@
 ---
-title: "Psalm 26 | The Treasury of David"
-linkTitle: 'Psalm 26'
+title: "Psalm 26"
+linkTitle: "Psalm 26"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Unity of subject is so distinctly maintained, that there are no sharp divisions."
+group: "Psalms"
 weight: 26
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Unity of subject is so distinctly maintained, that there are no sharp divisions.
 ---
 
 # Psalm 26

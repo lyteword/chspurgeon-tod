@@ -1,9 +1,9 @@
 ---
-title: "Psalm 43 | The Treasury of David"
-linkTitle: 'Psalm 43'
+title: "Psalm 43"
+linkTitle: "Psalm 43"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The psalmist cried to God in prayer, Ps 43:1-3."
+group: "Psalms"
 weight: 43
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The psalmist cried to God in prayer, Ps 43:1-3.
 ---
 
 # Psalm 43
