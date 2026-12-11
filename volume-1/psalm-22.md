@@ -1,9 +1,9 @@
 ---
-title: "Psalm 22 | The Treasury of David"
-linkTitle: 'Psalm 22'
+title: "Psalm 22"
+linkTitle: "Psalm 22"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This is beyond all others The Psalm of the Cross."
+group: "Psalms"
 weight: 22
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This is beyond all others The Psalm of the Cross.
 ---
 
 

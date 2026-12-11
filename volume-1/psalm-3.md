@@ -1,9 +1,9 @@
 ---
-title: "Psalm 3 | The Treasury of David"
-linkTitle: 'Psalm 3'
+title: "Psalm 3"
+linkTitle: "Psalm 3"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm may be divided into four parts of two verses each..."
+group: "Psalms"
 weight: 3
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. This Psalm may be divided into four parts of two verses each...
 ---
 
 # Psalm 3
