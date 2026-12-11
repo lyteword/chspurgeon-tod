@@ -1,9 +1,8 @@
 ---
-title: "Psalm 119 Verses 89-96 | The Treasury of David"
-linkTitle: 'Verses 89-96'
+title: "Psalm 119 Verses 89-96"
+linkTitle: "Verses 89-96"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. For ever, O LORD, thy word is settled in heaven."
 weight: 12
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. For ever, O LORD, thy word is settled in heaven.
 ---
 
 # Verses 89-96
