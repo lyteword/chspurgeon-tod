@@ -1,9 +1,9 @@
 ---
-title: "Psalm 91 | The Treasury of David"
-linkTitle: 'Psalm 91'
+title: "Psalm 91"
+linkTitle: "Psalm 91"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In the whole collection there is not a more cheering Psalm, its tone is elevated and sustained throughout, faith is at its best, and speaks nobly."
+group: "Psalms"
 weight: 91
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. In the whole collection there is not a more cheering Psalm, its tone is elevated and sustained throughout, faith is at its best, and speaks nobly.
 ---
 
 # Psalm 91

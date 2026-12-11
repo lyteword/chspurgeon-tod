@@ -1,9 +1,9 @@
 ---
-title: "Psalm 96 | The Treasury of David"
-linkTitle: 'Psalm 96'
+title: "Psalm 96"
+linkTitle: "Psalm 96"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We will make none, for the song is one and indivisible, a garment of praise without seam, woven from the top throughout."
+group: "Psalms"
 weight: 96
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. We will make none, for the song is one and indivisible, a garment of praise without seam, woven from the top throughout.
 ---
 
 # Psalm 96
