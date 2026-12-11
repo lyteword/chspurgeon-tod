@@ -1,9 +1,9 @@
 ---
-title: "Psalm 49 | The Treasury of David"
-linkTitle: 'Psalm 49'
+title: "Psalm 49"
+linkTitle: "Psalm 49"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The poet musician sings, to the accompaniment of his harp, the despicable character of those who trust in their wealth, and so he consoles the oppressed believer."
+group: "Psalms"
 weight: 49
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The poet musician sings, to the accompaniment of his harp, the despicable character of those who trust in their wealth, and so he consoles the oppressed believer.
 ---
 
 # Psalm 49

@@ -1,9 +1,9 @@
 ---
-title: "Psalm 42 | The Treasury of David"
-linkTitle: 'Psalm 42'
+title: "Psalm 42"
+linkTitle: "Psalm 42"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. That choice band of singers, the sons of Korah, are bidden to make this delightful Psalm one of their peculiars..."
+group: "Psalms"
 weight: 42
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. That choice band of singers, the sons of Korah, are bidden to make this delightful Psalm one of their peculiars...
 ---
 
 # Psalm 42
