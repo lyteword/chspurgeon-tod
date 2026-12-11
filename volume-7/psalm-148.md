@@ -1,9 +1,9 @@
 ---
-title: "Psalm 148 | The Treasury of David"
-linkTitle: 'Psalm 148'
+title: "Psalm 148"
+linkTitle: "Psalm 148"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The song is one and indivisible. It seems almost impossible to expound it in detail, for a living poem is not to be dissected verse by verse."
+group: "Psalms"
 weight: 148
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. The song is one and indivisible. It seems almost impossible to expound it in detail, for a living poem is not to be dissected verse by verse. 
 ---
 
 # Psalm 148

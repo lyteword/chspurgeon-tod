@@ -1,9 +1,9 @@
 ---
-title: "Psalm 132 | The Treasury of David"
-linkTitle: 'Psalm 132'
+title: "Psalm 132"
+linkTitle: "Psalm 132"
+description: "Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Our translators have rightly divided this Psalm."
+group: "Psalms"
 weight: 132
-description: >
-  Read the Treasury of David online. A verse-by-verse commentary on the Psalms by Charles Spurgeon. Our translators have rightly divided this Psalm.
 ---
 
 # Psalm 132
