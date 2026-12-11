@@ -1,28 +1,16 @@
 ---
-title: "The Treasury of David, Commentary on the Psalms | Read Bible Commentaries Online"
-linkTitle: "ToD"
-description: >
-  Explore the beauty of the Psalms in Charles Spurgeon's The Treasury of David.
-sidebar:
-  exclude: true
+title: "The Treasury of David"
+linkTitle: "The Treasury of David"
+description: "Charles Spurgeon's classic seven-volume devotional and expository commentary on the Book of Psalms."
+meta: "1869–1885 · Seven-Volume Complete Edition"
+author: "Charles H. Spurgeon"
+year: "1869–1885"
+weight: 3
+listStyle: "cards"
 cascade:
-  toc: true
-layout: single-section
+  edition: "The Treasury of David"
+  author: "Charles H. Spurgeon"
+  year: "1869–1885"
 ---
 
-# The Treasury of David
-
-Explore the beauty of the Psalms in Charles Spurgeon's The Treasury of David.
-
-## Table of Contents
-
-{{< cards cols="2" >}}
-  {{< card link="./volume-1" title="Volume One" icon="view-boards" subtitle="Psalms 1 to 26" >}}
-  {{< card link="./volume-2" title="Volume Two" icon="view-boards" subtitle="Psalms 27 to 52" >}}
-  {{< card link="./volume-3" title="Volume Three" icon="view-boards" subtitle="Psalms 53 to 78" >}}
-  {{< card link="./volume-4" title="Volume Four" icon="view-boards" subtitle="Psalms 79 to 103" >}}
-  {{< card link="./volume-5" title="Volume Five" icon="view-boards" subtitle="Psalms 104 to 118" >}}
-  {{< card link="./volume-6" title="Volume Six" icon="view-boards" subtitle="Psalm 119 & 120 to 124" >}}
-  {{< card link="./volume-7" title="Volume Seven" icon="view-boards" subtitle="Psalms 125 to Psalm 150" >}}
-{{< /cards >}}
-
+Published between 1869 and 1885, Charles H. Spurgeon's *The Treasury of David* is a monumental seven-volume exposition of the Book of Psalms. Combining Spurgeon's own verse-by-verse devotional commentary with curated extracts from centuries of Puritan and Reformed writers and homiletical hints for preachers, it remains one of the most beloved commentaries on the Psalter.
