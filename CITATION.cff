@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "The Treasury of David (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/chspurgeon-tod"
+url: "https://github.com/lyteword/chspurgeon-tod"
+license: CC0-1.0
+keywords:
+  - bible-commentary
+  - psalms
+  - charles-spurgeon
+  - treasury-of-david
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Treasury of David"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 1869
+    number-volumes: 7
+    publisher:
+      name: "Passmore & Alabaster"
+      city: "London"
+    notes: "Originally published in 7 volumes, 1869-1885. CCEL upstream print basis: New York: Marshall Brothers, Ltd. (1869), 6 vols., LCCN BS1430. Seven-volume Psalm distribution and prefaces follow Grace Gems."
+  - type: data
+    title: "Treasury of David: Volumes I-VI"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/spurgeon/treasury1.html"
